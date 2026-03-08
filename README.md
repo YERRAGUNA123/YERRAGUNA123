@@ -1,69 +1,20 @@
-# Hi there, I'm Yerra Guna Shekhar 👋
+Hi iam guna shekhar
 
-**2024 ECE Graduate | Tech Enthusiast | Intern**
+2024 graduate, self practioner of technology
 
----
+About me 
 
-## 👨‍🎓 About Me
+My name is yerra guna shekhar, i am studying data science , frontend and api .
 
-I’m Yerra Guna Shekhar, a 2024 graduate in Electronics and Communication Engineering (ECE) with a passion for technology and innovation. While my core is ECE, I have dived deep into computer science courses and hands-on projects, building skills in software development and data science.
+i have taken a step towards certification - datascience in internshala . 
+i  have taken my learnings from you tube . where i learned reactjs from forieghn tutorials. i am an indian.
 
-Currently, I am sharpening my skills through internships and real-world projects.
 
----
 
-## 🚀 What I’m Working On
+Skills- data analytics using excel and powerbi , meachine learning using ptyhon , fullstack using nodejs and reactjs
 
-- **Certified Data Scientist Intern @ Internshala**
-- **CodeAlpha Intern**
-- **Cloudcredits Intern (Present)**
 
----
+contact: guna.datascientist@gmail.com
 
-## 💡 Skills
 
-- Python
-- React
-- Machine Learning
-- Data Science
-- Cloud Technologies
-- Electronics & Communication fundamentals
 
----
-
-## 🏆 Certifications
-
-- **Certified Data Scientist Intern (Internshala)**
-- **CodeAlpha Intern**
-- **Cloudcredits Intern**
-
----
-
-## 📂 Projects
-
-You’ll find all my recent and favorite projects in my repositories.  
-Check out [MY_ALL_projects_Structured_presentation_](https://github.com/YERRAGUNA123/MY_ALL_projects_Structured_presentation_) and [MY_ALL_projects_Structured_presentation](https://github.com/YERRAGUNA123/MY_ALL_projects_Structured_presentation) for a structured view of my work!
-
----
-
-## 🌱 Interests
-
-- Exploring AI & Machine Learning
-- Building cool web apps
-- Cloud computing
-- Electronics and embedded systems
-
----
-
-## 📫 Connect With Me
-
-<!-- Add your social links below! Example: -->
-<!-- [LinkedIn](#) | [Twitter](#) | [Personal Website](#) -->
-
----
-
-> “Tech enthusiast & lifelong learner, always ready to take on new challenges!”
-
----
-
-![Yerra Guna Shekhar’s GitHub stats](https://github-readme-stats.vercel.app/api?username=YERRAGUNA123&show_icons=true&theme=radical)
